@@ -1,0 +1,35 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora RESICO</title>
+    <link rel="stylesheet" href="estilos.css"/>
+</head>
+<body>
+    <h1>Calculadora RESICO</h1>
+    <h2>Calcula tu ISR como Persona Física RESICO</h2>
+
+    <div class="calculadora"><form id="calc-form">
+        <label for="Ingresos">Ingresos:</label>
+        <input type="text" id="income" placeholder="Ingresos del periodo" required/><br/><br/>
+
+        <label for="Retenciones">Retenciones ISR:</label>
+        <input type="text" id="retenciones-isr" placeholder="Retenciones del periodo" required/><br/><br/>
+
+        <button type="button" id="calculate-btn">Calcular ISR</button><br/><br/>
+       
+        <label for="tasa-impositiva">Tasa Aplicable:</label>
+        <input type="text" id="tasa-isr" readonly/> <br/><br/>
+
+        <label for="isr-a-pagar">ISR a Pagar:</label>
+        <input type="text" id="isr-por-pagar" readonly/> 
+        <button type="button" id="clear-btn">Limpiar</button> <!-- Nuevo botón --> <br/><br/> <br/><br/>
+
+        <!-- Contenedor para mostrar el mensaje de error o resultado -->
+        <p id="resultado-mensaje" style="font-weight: bold;"></p><br/><br/>
+
+        
+    </form></div>
+
+    <script src="resico.js"></script>
+</body>
+</html>

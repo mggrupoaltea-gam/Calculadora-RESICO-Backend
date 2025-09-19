@@ -1,0 +1,82 @@
+@font-face {
+    font-family: 'Kollektif';
+    src: url('kollektif/Kollektif.ttf') format('truetype'),
+         url('kollektif/Kollektif.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Kollektif', sans-serif;
+}
+
+h1 {
+    color: #155de9;
+    text-transform: uppercase;
+    font-size: xx-large;
+}
+
+h2 {
+    color: #55de90;
+    font-size: x-large;
+}
+
+.calculadora {
+    padding: 20px;
+    font-size: medium;
+    max-width: 250px; /* Limitar el ancho del formulario */
+    margin-left: 10px;
+}
+
+#calc-form {
+    display: grid;
+    gap: 2px; /* Espaciado entre elementos */
+}
+
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Botones */
+#calculate-btn {
+    padding: 10px;
+    background-color: #155de9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #155de9;
+}
+
+/* Estilos para los resultados */
+#tasa-isr, #isr-por-pagar {
+    background-color: #f3f3f3;
+}
+
+#clear-btn {
+    margin-bottom: 0.1px; /* Reducir el espacio debajo del botón */
+    padding: 10px;
+    background-color: #155de9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#resultado-mensaje {
+    margin-top: -50px; /* Eliminar el margen superior */
+    font-size: 14px;
+    color: #d9534f; /* Color rojo para destacar errores */
+    text-align: center;
+}
+
